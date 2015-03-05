@@ -1,4 +1,4 @@
-# How To:  
+# How To  
 
 ### Create a Material Design Activity
 * Activity
