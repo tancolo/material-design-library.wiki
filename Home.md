@@ -7,7 +7,7 @@
 * ViewPager Activity
 * ViewPagerWithTabs Activity  
   
-View code here: [Create a Material Design Activity](https://github.com/DenisMondon/material-design-library/wiki/Create-a-Material-Design-Activity)
+View code here: [Create a Material Design Activity](https://github.com/DenisMondon/material-design-library/wiki/1.-Create-a-Material-Design-Activity)
 
 ### Create a Material Design CardView
 * Normal CardView
