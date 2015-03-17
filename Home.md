@@ -9,6 +9,13 @@
   
 View code here: [Create a Material Design Activity](https://github.com/DenisMondon/material-design-library/wiki/1.-Create-a-Material-Design-Activity)
 
+### Create a Material Design Fragment
+* ListView Fragment
+* ViewPager Fragment
+* ViewPagerWithTabs Fragment
+  
+View code here: *coming soon*
+
 ### Create a Material Design CardView
 * Normal CardView
 * Left Image CardView
