@@ -7,18 +7,18 @@
 * ViewPager Activity
 * ViewPagerWithTabs Activity  
   
-View code here: [Create a Material Design Activity](https://github.com/DenisMondon/material-design-library/wiki/1.-Create-a-Material-Design-Activity)
+See code here: [Create a Material Design Activity](https://github.com/DenisMondon/material-design-library/wiki/1.-Create-a-Material-Design-Activity)
 
 ### Create a Material Design Fragment
 * ListView Fragment
 * ViewPager Fragment
 * ViewPagerWithTabs Fragment
   
-View code here: [Create a Material Design Fragment](https://github.com/DenisMondon/material-design-library/wiki/2.-Create-a-Material-Design-Fragment)
+See code here: [Create a Material Design Fragment](https://github.com/DenisMondon/material-design-library/wiki/2.-Create-a-Material-Design-Fragment)
 
 ### Create a Material Design CardView
 * Normal CardView
 * Left Image CardView
 * Top Image CardView
   
-View code here: *coming soon*
+See code here: *coming soon*
