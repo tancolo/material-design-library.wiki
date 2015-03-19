@@ -14,7 +14,7 @@ View code here: [Create a Material Design Activity](https://github.com/DenisMond
 * ViewPager Fragment
 * ViewPagerWithTabs Fragment
   
-View code here: *coming soon*
+View code here: [Create a Material Design Fragment](https://github.com/DenisMondon/material-design-library/wiki/2.-Create-a-Material-Design-Fragment)
 
 ### Create a Material Design CardView
 * Normal CardView
