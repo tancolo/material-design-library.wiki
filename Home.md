@@ -3,6 +3,7 @@
 ### Create a Material Design Activity
 * Activity
 * ListView Activity
+* ScrollView Activity
 * NavigationDrawer Activity
 * ViewPager Activity
 * ViewPagerWithTabs Activity  
