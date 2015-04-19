@@ -1,5 +1,11 @@
 # How To  
 
+### Add SearchBar to your Activity
+See code here: *coming soon*
+
+### Add Accounts to your NavigationDrawer Activity
+See code here: *coming soon*
+
 ### Create a Material Design Activity
 * Activity
 * ListView Activity
