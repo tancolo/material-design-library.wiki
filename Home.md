@@ -18,6 +18,7 @@ See code here: [Create a Material Design Activity](https://github.com/DenisMondo
 
 ### Create a Material Design Fragment
 * ListView Fragment
+* ScrollView Fragment
 * ViewPager Fragment
 * ViewPagerWithTabs Fragment
   
