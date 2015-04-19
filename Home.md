@@ -1,7 +1,7 @@
 # How To  
 
 ### Add SearchBar in your Activity
-See code here: [https://github.com/DenisMondon/material-design-library/wiki/4.-Add-SearchBar-to-your-Activity](Add SearchBar in your Activity)
+See code here: [Add SearchBar in your Activity] (https://github.com/DenisMondon/material-design-library/wiki/4.-Add-SearchBar-to-your-Activity)
 
 ### Add Accounts in your NavigationDrawer Activity
 See code here: *coming soon*
