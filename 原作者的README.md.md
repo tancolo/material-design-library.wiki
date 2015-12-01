@@ -15,7 +15,7 @@ It offers a lot of Material Design classes easy to use like a CardView or a Navi
 [![Material Design Library on Google Play Store](http://developer.android.com/images/brand/en_generic_rgb_wo_60.png)](https://play.google.com/store/apps/details?id=com.blunderer.materialdesignlibrary.sample)
 
 ###测试图片
-[![NavigationDrawer with Accounts](https://github.com/tancolo/material-design-library/tree/develop/images/screen06.png)]
+[![NavigationDrawer with Accounts](https://github.com/tancolo/material-design-library/tree/develop/images/screen06.png)]()
 
 ![NavigationDrawer with Accounts](https://github.com/tancolo/material-design-library/tree/develop/images/screen06.png) ![NavigationDrawer with Small Accounts Layout](https://github.com/tancolo/material-design-library/tree/develop/images/screen11.png)
 ![CardView with Image on the Top](https://github.com/tancolo/material-design-library/tree/develop/images/screen07.png) ![SearchBar with Auto Completion](https://github.com/tancolo/material-design-library/tree/develop/images/screen13.png)
